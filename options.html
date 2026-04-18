@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>YouTube要約 設定</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      max-width: 480px;
+      margin: 32px auto;
+      padding: 0 16px;
+      color: #333;
+    }
+    h1 {
+      font-size: 20px;
+      margin-bottom: 24px;
+    }
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: bold;
+      margin-top: 16px;
+      margin-bottom: 4px;
+    }
+    input[type="text"], input[type="password"] {
+      width: 100%;
+      padding: 8px;
+      font-size: 14px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box;
+    }
+    button {
+      margin-top: 24px;
+      padding: 10px 24px;
+      background-color: #4285f4;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #2b6fd6;
+    }
+    #status {
+      margin-top: 12px;
+      font-size: 13px;
+      color: #34a853;
+    }
+    .hint {
+      font-size: 11px;
+      color: #888;
+      margin-top: 2px;
+    }
+  </style>
+</head>
+<body>
+  <h1>YouTube要約 → Notion保存 設定</h1>
+
+  <label for="claudeApiKey">Claude APIキー</label>
+  <input type="password" id="claudeApiKey" placeholder="sk-ant-..." />
+  <p class="hint">https://console.anthropic.com/settings/keys から取得</p>
+
+  <label for="notionToken">Notion Integration Token</label>
+  <input type="password" id="notionToken" placeholder="secret_..." />
+  <p class="hint">https://www.notion.so/my-integrations から取得</p>
+
+  <label for="notionDbId">Notion データベースID</label>
+  <input type="text" id="notionDbId" placeholder="32文字の英数字" />
+  <p class="hint">NotionデータベースのURLから取得（?v= より前の32文字）</p>
+
+  <button id="saveBtn">保存</button>
+  <p id="status"></p>
+
+  <script src="options.js"></script>
+</body>
+</html>
