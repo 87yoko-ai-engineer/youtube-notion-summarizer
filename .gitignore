@@ -1,0 +1,10 @@
+# APIキーや秘密情報を含む可能性のあるファイル
+.env
+*.local
+secrets.*
+
+# OS・エディタが自動生成するファイル
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
