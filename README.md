@@ -2,6 +2,17 @@
 
 YouTubeの動画ページにワンクリックで「要約→Notion」ボタンを追加し、字幕をAIが要約してNotionのデータベースに自動保存するChrome拡張機能。
 
+## スクリーンショット
+
+**YouTubeページのボタン**
+![YouTubeページのボタン](screenshots/screenshot-button.png)
+
+**Notion DBへの保存結果**
+![Notion DBへの保存結果](screenshots/screenshot-notion.png)
+
+**Chrome拡張機能**
+![Chrome拡張機能](screenshots/screenshot-extension.png)
+
 ## 機能
 
 - YouTubeの動画ページに「要約→Notion」ボタンを表示
