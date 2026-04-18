@@ -293,6 +293,9 @@ async function saveToNotion({ title, url, channel, thumbnail, summary, notionTok
         視聴日: {
           date: { start: new Date().toISOString().split("T")[0] },
         },
+        サムネイル: {
+          files: [{ type: "external", name: "thumbnail", external: { url: thumbnail } }],
+        },
       },
       children: [
         {
